@@ -119,4 +119,7 @@ Todos los ataques de este repositorio se ejecutaron **exclusivamente contra máq
 
 ## 👤 Autor
 
-_Completar con tu nombre, LinkedIn y/o contacto profesional._
+**Roberto Nahuel Mendoza**
+Aspirante a SOC Analyst / Blue Team
+🔗 [LinkedIn](https://www.linkedin.com/in/roberto-nahuel-mendoza/)
+💻 [GitHub](https://github.com/Roberto-Nahuel-Mendoza)
